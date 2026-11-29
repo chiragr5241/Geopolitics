@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T12:17:19Z",
+  "updated_at": "2026-11-29T15:10:36Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -166,8 +166,8 @@
         "starship",
         "spaceport"
       ],
-      "last_update_at": "2026-11-27",
-      "update_count": 59,
+      "last_update_at": "2026-11-29",
+      "update_count": 60,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -206,7 +206,7 @@
         "kherson"
       ],
       "last_update_at": "2026-11-29",
-      "update_count": 872,
+      "update_count": 880,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -250,7 +250,7 @@
         "taipei"
       ],
       "last_update_at": "2026-11-29",
-      "update_count": 539,
+      "update_count": 542,
       "resolved_at": null,
       "notes": "",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg/1920px-2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg",
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-11-28",
-      "update_count": 68,
+      "last_update_at": "2026-11-29",
+      "update_count": 69,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -662,7 +662,7 @@
         "missile"
       ],
       "last_update_at": "2026-11-29",
-      "update_count": 1252,
+      "update_count": 1259,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 from intel_feed, past-4-months major beats."
     },
@@ -695,8 +695,8 @@
         "redistricting",
         "kalshi"
       ],
-      "last_update_at": "2026-11-25",
-      "update_count": 112,
+      "last_update_at": "2026-11-29",
+      "update_count": 113,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -889,7 +889,7 @@
         "golan"
       ],
       "last_update_at": "2026-11-29",
-      "update_count": 519,
+      "update_count": 523,
       "resolved_at": null,
       "notes": "Seeded 2026-09-04 from DW interview on SDF dissolution (youtube NdTqksVqy78). Syria-specific sources registered at the same time: enab-baladi, sana, syria-direct, north-press-agency, middle-east-eye, al-monitor, arab-news, gdelt-sy-syria, plus research-scope SOHR, The New Arab, Rudaw, World Bank, IMF, ICG.",
       "custom": true,
@@ -1005,7 +1005,7 @@
         "prime minister"
       ],
       "last_update_at": "2026-11-29",
-      "update_count": 189,
+      "update_count": 190,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. France-specific sources registered at the same time: le-monde-english, rfi-english, the-local-france (wire), connexion-france (research).",
       "custom": true,
