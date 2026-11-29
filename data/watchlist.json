@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T14:19:23Z",
+  "updated_at": "2026-11-29T12:17:19Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -205,7 +205,7 @@
         "zaporizhzhia",
         "kherson"
       ],
-      "last_update_at": "2026-11-28",
+      "last_update_at": "2026-11-29",
       "update_count": 872,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
@@ -249,7 +249,7 @@
         "reunification",
         "taipei"
       ],
-      "last_update_at": "2026-11-28",
+      "last_update_at": "2026-11-29",
       "update_count": 539,
       "resolved_at": null,
       "notes": "",
@@ -624,7 +624,7 @@
         "uav",
         "swarm"
       ],
-      "last_update_at": "2026-11-28",
+      "last_update_at": "2026-11-29",
       "update_count": 57,
       "resolved_at": null,
       "notes": "",
@@ -661,7 +661,7 @@
         "blockade",
         "missile"
       ],
-      "last_update_at": "2026-11-28",
+      "last_update_at": "2026-11-29",
       "update_count": 1252,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 from intel_feed, past-4-months major beats."
@@ -888,7 +888,7 @@
         "hts",
         "golan"
       ],
-      "last_update_at": "2026-11-28",
+      "last_update_at": "2026-11-29",
       "update_count": 519,
       "resolved_at": null,
       "notes": "Seeded 2026-09-04 from DW interview on SDF dissolution (youtube NdTqksVqy78). Syria-specific sources registered at the same time: enab-baladi, sana, syria-direct, north-press-agency, middle-east-eye, al-monitor, arab-news, gdelt-sy-syria, plus research-scope SOHR, The New Arab, Rudaw, World Bank, IMF, ICG.",
@@ -1004,7 +1004,7 @@
         "general strike",
         "prime minister"
       ],
-      "last_update_at": "2026-11-27",
+      "last_update_at": "2026-11-29",
       "update_count": 189,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. France-specific sources registered at the same time: le-monde-english, rfi-english, the-local-france (wire), connexion-france (research).",
