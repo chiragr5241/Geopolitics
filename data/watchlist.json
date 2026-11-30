@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T15:10:36Z",
+  "updated_at": "2026-11-30T12:17:28Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -1082,8 +1082,8 @@
         "redwood research",
         "alignment"
       ],
-      "last_update_at": "2026-11-27",
-      "update_count": 27,
+      "last_update_at": "2026-11-30",
+      "update_count": 28,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. AI-safety sources registered at the same time: transformer, ai-safety-newsletter (wire), mit-technology-review, uk-ai-security-institute, metr (research).",
       "custom": true,
