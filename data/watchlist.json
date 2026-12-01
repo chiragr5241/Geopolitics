@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T13:32:09Z",
+  "updated_at": "2026-12-01T12:17:33Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -205,8 +205,8 @@
         "zaporizhzhia",
         "kherson"
       ],
-      "last_update_at": "2026-11-30",
-      "update_count": 887,
+      "last_update_at": "2026-12-01",
+      "update_count": 888,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -249,8 +249,8 @@
         "reunification",
         "taipei"
       ],
-      "last_update_at": "2026-11-30",
-      "update_count": 546,
+      "last_update_at": "2026-12-01",
+      "update_count": 547,
       "resolved_at": null,
       "notes": "",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg/1920px-2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg",
