@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T13:31:05Z",
+  "updated_at": "2026-12-03T12:17:34Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -81,8 +81,8 @@
         "right of reply",
         "un podium"
       ],
-      "last_update_at": "2026-11-26",
-      "update_count": 77,
+      "last_update_at": "2026-12-03",
+      "update_count": 78,
       "resolved_at": null,
       "notes": "Created 2026-09-28. Transcripts: scripts/pull_un_speeches.py; summaries: data/un_speeches/unga81/summaries.json; analysis: scripts/analyze_un_speeches.py -> data/un_speeches/unga81.json, rendered by speeches.html. 2026-11-03: became the UNGA branch of st-20261103-united-nations; daily General Assembly reports (plenary + Main Committees) land here via scripts/un_story_updates.py.",
       "custom": true,
