@@ -23,7 +23,7 @@ npr,NPR,National Public Radio,Official news channels,web,npr.org,,,,western-us,U
 politico,Politico,Politico EU;Politico Europe,Official news channels,web,politico.com,,,,western-us,US,research,active,seed,2026-07-28,,,,
 the-hill,The Hill,Hill,Official news channels,web,thehill.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-27T13:31:21Z,1,
 france-24,France 24,France24;F24,Official news channels,web,france24.com,,,,french,FR,research,active,seed,2026-07-28,,2026-11-21T16:02:24Z,1,
-kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-03T15:19:55Z,1,
+kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-04T12:16:45Z,1,
 kyiv-post,Kyiv Post,Kiev Post,Official news channels,web,kyivpost.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-30T13:31:49Z,1,
 ukrainska-pravda,Ukrainska Pravda,Ukrayinska Pravda;Ukrainian Pravda,Official news channels,web,pravda.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-17T12:19:28Z,1,
 euromaidan-press,Euromaidan Press,Euromaidan,Official news channels,web,euromaidanpress.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,,,
@@ -283,7 +283,7 @@ ai-safety-newsletter,AI Safety Newsletter (CAIS),CAIS;Center for AI Safety,Offic
 mit-technology-review,MIT Technology Review,MIT Tech Review;Technology Review,Official news channels,web,technologyreview.com,,,,tech,US,research,active,agent,2026-10-18,,,,
 uk-ai-security-institute,UK AI Security Institute,AISI;AI Safety Institute,Official news channels,web,aisi.gov.uk,,,,institutional,GB,research,active,agent,2026-10-18,,,,
 metr,METR,Model Evaluation and Threat Research,Official news channels,web,metr.org,,,,institutional,US,research,active,agent,2026-10-18,,,,
-un-press,UN Meetings Coverage,UN Press;press.un.org;UN Meetings Coverage and Press Releases,Official news channels,web,press.un.org,,https://press.un.org/en/rss.xml,,institutional,UN,research,active,user,2026-11-04,,2026-11-19T13:31:49Z,3,Official record of UN meetings. Pulled by scripts/pull_un_daily.py (NOT pull_wires); its RSS holds only the 10 latest releases; HTML pages 406 automated clients.
+un-press,UN Meetings Coverage,UN Press;press.un.org;UN Meetings Coverage and Press Releases,Official news channels,web,press.un.org,,https://press.un.org/en/rss.xml,,institutional,UN,research,active,user,2026-11-04,,2026-12-04T12:16:45Z,4,Official record of UN meetings. Pulled by scripts/pull_un_daily.py (NOT pull_wires); its RSS holds only the 10 latest releases; HTML pages 406 automated clients.
 latin-times,Latin Times,,Official news channels,web,latintimes.com,,,,research,US,research,active,user,2026-11-12,,,,
 townhall,Townhall,,Official news channels,web,townhall.com,,,,research,US,research,active,user,2026-11-12,,,,
 washington-times,Washington Times,,Official news channels,web,washingtontimes.com,,,,research,US,research,active,user,2026-11-12,,2026-11-17T12:19:28Z,1,
