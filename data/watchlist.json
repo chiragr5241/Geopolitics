@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T12:17:16Z",
+  "updated_at": "2026-12-06T12:17:06Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-12-04",
-      "update_count": 74,
+      "last_update_at": "2026-12-06",
+      "update_count": 75,
       "resolved_at": null,
       "notes": "",
       "custom": true,
