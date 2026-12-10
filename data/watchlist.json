@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:17:11Z",
+  "updated_at": "2026-12-10T12:16:57Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -122,8 +122,8 @@
         "mindich",
         "zelensky"
       ],
-      "last_update_at": "2026-12-07",
-      "update_count": 55,
+      "last_update_at": "2026-12-10",
+      "update_count": 56,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 via web research; no coverage in intel_feed."
     },
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-12-08",
-      "update_count": 76,
+      "last_update_at": "2026-12-10",
+      "update_count": 77,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -624,8 +624,8 @@
         "uav",
         "swarm"
       ],
-      "last_update_at": "2026-12-04",
-      "update_count": 58,
+      "last_update_at": "2026-12-10",
+      "update_count": 59,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -763,8 +763,8 @@
         "lok sabha",
         "rahul gandhi"
       ],
-      "last_update_at": "2026-12-08",
-      "update_count": 129,
+      "last_update_at": "2026-12-10",
+      "update_count": 130,
       "resolved_at": null,
       "notes": "",
       "custom": true,
