@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T12:16:58Z",
+  "updated_at": "2026-12-13T12:16:43Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -763,8 +763,8 @@
         "lok sabha",
         "rahul gandhi"
       ],
-      "last_update_at": "2026-12-10",
-      "update_count": 130,
+      "last_update_at": "2026-12-13",
+      "update_count": 131,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -1004,8 +1004,8 @@
         "general strike",
         "prime minister"
       ],
-      "last_update_at": "2026-12-09",
-      "update_count": 200,
+      "last_update_at": "2026-12-13",
+      "update_count": 201,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. France-specific sources registered at the same time: le-monde-english, rfi-english, the-local-france (wire), connexion-france (research).",
       "custom": true,
@@ -1082,8 +1082,8 @@
         "redwood research",
         "alignment"
       ],
-      "last_update_at": "2026-12-09",
-      "update_count": 32,
+      "last_update_at": "2026-12-13",
+      "update_count": 33,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. AI-safety sources registered at the same time: transformer, ai-safety-newsletter (wire), mit-technology-review, uk-ai-security-institute, metr (research).",
       "custom": true,
