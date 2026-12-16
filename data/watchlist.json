@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T12:16:58Z",
+  "updated_at": "2026-12-16T12:16:48Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-12-10",
-      "update_count": 77,
+      "last_update_at": "2026-12-16",
+      "update_count": 78,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -1004,8 +1004,8 @@
         "general strike",
         "prime minister"
       ],
-      "last_update_at": "2026-12-13",
-      "update_count": 201,
+      "last_update_at": "2026-12-16",
+      "update_count": 202,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. France-specific sources registered at the same time: le-monde-english, rfi-english, the-local-france (wire), connexion-france (research).",
       "custom": true,
