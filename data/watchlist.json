@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T12:17:42Z",
+  "updated_at": "2026-12-18T12:16:58Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -166,8 +166,8 @@
         "starship",
         "spaceport"
       ],
-      "last_update_at": "2026-12-09",
-      "update_count": 66,
+      "last_update_at": "2026-12-18",
+      "update_count": 67,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -661,8 +661,8 @@
         "blockade",
         "missile"
       ],
-      "last_update_at": "2026-12-17",
-      "update_count": 1277,
+      "last_update_at": "2026-12-18",
+      "update_count": 1278,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 from intel_feed, past-4-months major beats."
     },
@@ -695,8 +695,8 @@
         "redistricting",
         "kalshi"
       ],
-      "last_update_at": "2026-12-14",
-      "update_count": 120,
+      "last_update_at": "2026-12-18",
+      "update_count": 121,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
