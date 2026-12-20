@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T12:18:20Z",
+  "updated_at": "2026-12-20T12:16:56Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -28,8 +28,8 @@
         "un news",
         "noon briefing"
       ],
-      "last_update_at": "2026-12-19",
-      "update_count": 623,
+      "last_update_at": "2026-12-20",
+      "update_count": 624,
       "resolved_at": null,
       "notes": "Created 2026-11-03. Umbrella story for the UN's own daily reporting. Beats: scripts/un_story_updates.py from data/un_daily/reports.csv (scripts/pull_un_daily.py) — every report, with General Assembly reports also copied onto the UNGA 81 branch (parent_id). Feed rows: link_sources=['UN News'] makes link_stories.py link every UN News row and nothing else (keywords alone would pull in the whole wire); update_stories.py (7a) skips link_sources stories.",
       "custom": true,
@@ -81,8 +81,8 @@
         "right of reply",
         "un podium"
       ],
-      "last_update_at": "2026-12-17",
-      "update_count": 82,
+      "last_update_at": "2026-12-20",
+      "update_count": 84,
       "resolved_at": null,
       "notes": "Created 2026-09-28. Transcripts: scripts/pull_un_speeches.py; summaries: data/un_speeches/unga81/summaries.json; analysis: scripts/analyze_un_speeches.py -> data/un_speeches/unga81.json, rendered by speeches.html. 2026-11-03: became the UNGA branch of st-20261103-united-nations; daily General Assembly reports (plenary + Main Committees) land here via scripts/un_story_updates.py.",
       "custom": true,
@@ -661,8 +661,8 @@
         "blockade",
         "missile"
       ],
-      "last_update_at": "2026-12-18",
-      "update_count": 1278,
+      "last_update_at": "2026-12-20",
+      "update_count": 1280,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 from intel_feed, past-4-months major beats."
     },
