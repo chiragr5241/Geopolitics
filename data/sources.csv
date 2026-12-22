@@ -1,8 +1,8 @@
 source_id,name,aliases,category,kind,domain,handle,feed_url,query,perspective,source_country,scope,status,added_by,added_at,corrected_from,last_ok_at,last_items,notes
 bbc-world,BBC World,BBC;BBC News;BBC World News;BBC World Service,Official news channels,rss,bbc.co.uk,,https://feeds.bbci.co.uk/news/world/rss.xml,,western-uk,GB,wire,active,seed,2026-07-28,,2026-12-03T15:03:32Z,34,Pulled by pull_wires.py
 dw-english,DW English,DW;Deutsche Welle;DW News,Official news channels,rss,dw.com,,https://rss.dw.com/rdf/rss-en-world,,german,DE,wire,active,seed,2026-07-28,,2026-12-03T15:03:32Z,11,Pulled by pull_wires.py
-al-jazeera,Al Jazeera,AlJazeera;Al Jazeera English;AJE;Al-Jazeera,Official news channels,rss,aljazeera.com,,https://www.aljazeera.com/xml/rss/all.xml,,gulf,QA,wire,active,seed,2026-07-28,,2026-12-20T12:16:56Z,1,Pulled by pull_wires.py
-un-news,UN News,United Nations News;UN;UN News Centre,Official news channels,rss,news.un.org,,https://news.un.org/feed/subscribe/en/news/all/rss.xml,,institutional,UN,wire,active,seed,2026-07-28,,2026-12-07T12:17:08Z,1,Pulled by pull_wires.py
+al-jazeera,Al Jazeera,AlJazeera;Al Jazeera English;AJE;Al-Jazeera,Official news channels,rss,aljazeera.com,,https://www.aljazeera.com/xml/rss/all.xml,,gulf,QA,wire,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,Pulled by pull_wires.py
+un-news,UN News,United Nations News;UN;UN News Centre,Official news channels,rss,news.un.org,,https://news.un.org/feed/subscribe/en/news/all/rss.xml,,institutional,UN,wire,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,Pulled by pull_wires.py
 bno-news,BNO News,BNO;BNONews,Official news channels,rss,bnonews.com,,https://bnonews.com/index.php/feed/,,wire-fast,,wire,active,seed,2026-07-28,,2026-12-03T15:03:32Z,10,Fast-lead breaking wire
 gdelt-ru-ukraine,GDELT/RU Ukraine,GDELT RU;GDELT Russia,Official news channels,gdelt,gdeltproject.org,,,ukraine sourcecountry:RS sourcelang:english,russia,RU,wire,active,seed,2026-07-28,,2026-12-02T12:46:09Z,7,Russian-reported Ukraine coverage
 gdelt-cn-taiwan,GDELT/CN Taiwan,GDELT CN;GDELT China,Official news channels,gdelt,gdeltproject.org,,,taiwan sourcecountry:CH sourcelang:english,chinese,CN,wire,active,seed,2026-07-28,,2026-12-02T12:46:09Z,0,Chinese-reported Taiwan coverage
@@ -16,14 +16,14 @@ new-york-times,The New York Times,NYT;New York Times;NY Times,Official news chan
 washington-post,The Washington Post,WaPo;Washington Post,Official news channels,web,washingtonpost.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-12-08T12:17:39Z,1,
 financial-times,Financial Times,FT;Financial Times London,Official news channels,web,ft.com,,,,western-uk,GB,research,active,seed,2026-07-28,,,,
 bloomberg,Bloomberg,Bloomberg News,Official news channels,web,bloomberg.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-12-19T12:17:53Z,1,
-cnbc,CNBC,,Official news channels,web,cnbc.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-12-09T12:17:07Z,1,
+cnbc,CNBC,,Official news channels,web,cnbc.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,
 cnn,CNN,CNN International,Official news channels,web,cnn.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-27T13:31:21Z,1,
 nbc-news,NBC News,NBC,Official news channels,web,nbcnews.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-26T14:30:52Z,1,
 npr,NPR,National Public Radio,Official news channels,web,npr.org,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-24T15:49:58Z,1,
 politico,Politico,Politico EU;Politico Europe,Official news channels,web,politico.com,,,,western-us,US,research,active,seed,2026-07-28,,,,
 the-hill,The Hill,Hill,Official news channels,web,thehill.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-27T13:31:21Z,1,
 france-24,France 24,France24;F24,Official news channels,web,france24.com,,,,french,FR,research,active,seed,2026-07-28,,2026-12-19T12:17:53Z,1,
-kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-08T12:17:39Z,2,
+kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,
 kyiv-post,Kyiv Post,Kiev Post,Official news channels,web,kyivpost.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-30T13:31:49Z,1,
 ukrainska-pravda,Ukrainska Pravda,Ukrayinska Pravda;Ukrainian Pravda,Official news channels,web,pravda.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-17T12:19:28Z,1,
 euromaidan-press,Euromaidan Press,Euromaidan,Official news channels,web,euromaidanpress.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,,,
@@ -50,7 +50,7 @@ military-times,Military Times,MilitaryTimes,Official news channels,web,militaryt
 defensescoop,DefenseScoop,Defense Scoop,Official news channels,web,defensescoop.com,,,,defense-trade,US,research,active,seed,2026-07-28,,,,
 army-recognition,Army Recognition,ArmyRecognition,Official news channels,web,armyrecognition.com,,,,defense-trade,FR,research,active,seed,2026-07-28,,2026-11-12T12:19:57Z,1,
 space-news,SpaceNews,Space News,Official news channels,web,spacenews.com,,,,space-trade,US,research,active,seed,2026-07-28,,2026-12-05T12:17:16Z,1,
-space-com,Space.com,Space com;Spacecom,Official news channels,web,space.com,,,,space-trade,US,research,active,seed,2026-07-28,,2026-12-08T12:17:39Z,2,
+space-com,Space.com,Space com;Spacecom,Official news channels,web,space.com,,,,space-trade,US,research,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,
 nasaspaceflight,NASASpaceflight,NASA Spaceflight;NSF,Official news channels,web,nasaspaceflight.com,,,,space-trade,US,research,active,seed,2026-07-28,,2026-11-09T14:36:57Z,1,
 ars-technica,Ars Technica,ArsTechnica,Official news channels,web,arstechnica.com,,,,tech,US,research,active,seed,2026-07-28,,,,
 reliefweb,ReliefWeb,Relief Web,Official news channels,web,reliefweb.int,,,,institutional,UN,research,active,seed,2026-07-28,,,,ReliefWeb API needs a registered appname before it can be an rss/wire source
@@ -62,8 +62,8 @@ olympics-com,Olympics.com,,Official news channels,web,olympics.com,,,,institutio
 the-baltimore-sun,The Baltimore Sun,Baltimore Sun,Official news channels,web,baltimoresun.com,,,,western-us,US,research,active,backfill,2026-07-28,,,,
 the-motley-fool,The Motley Fool,Motley Fool,Official news channels,web,fool.com,,,,markets,US,research,active,backfill,2026-07-28,,2026-11-24T15:49:58Z,1,
 benzinga,Benzinga,,Official news channels,web,benzinga.com,,,,markets,US,research,active,backfill,2026-07-28,,2026-08-01T14:29:29Z,1,
-forbes,Forbes,,Official news channels,web,forbes.com,,,,western-us,US,research,active,backfill,2026-07-28,,2026-08-07T14:28:32Z,1,
-gulf-news,Gulf News,,Official news channels,web,gulfnews.com,,,,gulf,AE,research,active,backfill,2026-07-28,,2026-11-14T12:20:14Z,1,
+forbes,Forbes,,Official news channels,web,forbes.com,,,,western-us,US,research,active,backfill,2026-07-28,,2026-12-22T12:17:29Z,1,
+gulf-news,Gulf News,,Official news channels,web,gulfnews.com,,,,gulf,AE,research,active,backfill,2026-07-28,,2026-12-22T12:17:29Z,1,
 medianama,MediaNama,,Official news channels,web,medianama.com,,,,indian,IN,research,active,backfill,2026-07-28,,2026-11-12T12:19:57Z,1,
 the-barents-observer,The Barents Observer,Barents Observer,Official news channels,web,thebarentsobserver.com,,,,nordic,NO,research,active,user,2026-07-28,Barents Observer,,,Independent Norwegian outlet covering the Arctic/Barents region
 yt-caspianreport,CaspianReport,CaspianReport (YouTube),YouTube: Geopolitics & Public Policy;YouTube: Geography & Cities,youtube,youtube.com,CaspianReport,https://www.youtube.com/feeds/videos.xml?channel_id=UCwnKziETDbHJtx78nIkfYug,,video,,video,active,seed-youtube,2026-07-28,,2026-12-03T15:36:07Z,0,confirmed as 'CaspianReport' (channel_id=UCwnKziETDbHJtx78nIkfYug)
@@ -308,10 +308,15 @@ lcp,LCP,,Official news channels,web,lcp.fr,,,,research,FR,research,active,user,2
 the-shillong-times,The Shillong Times,,Official news channels,web,theshillongtimes.com,,,,research,IN,research,active,user,2026-12-13,,,,
 iran-international,Iran International,,Official news channels,web,iranintl.com,,,,iran-diaspora,GB,research,active,user,2026-12-17,,2026-12-20T12:16:56Z,1,
 kuwait-times,Kuwait Times,,Official news channels,web,kuwaittimes.com,,,,gulf,KW,research,active,user,2026-12-17,,2026-12-17T12:17:33Z,1,
-ouest-france,Ouest-France,,Official news channels,web,ouest-france.fr,,,,french,FR,research,active,story-tracker,2026-12-19,,,,
+ouest-france,Ouest-France,,Official news channels,web,ouest-france.fr,,,,french,FR,research,active,story-tracker,2026-12-19,,2026-12-22T12:17:29Z,1,
 franceinfo,franceinfo,,Official news channels,web,franceinfo.fr,,,,french,FR,research,active,story-tracker,2026-12-19,,,,
 techcrunch,TechCrunch,,Official news channels,web,techcrunch.com,,,,western-us,US,research,active,story-tracker,2026-12-19,,,,
 streetsblog-nyc,Streetsblog NYC,,Official news channels,web,nyc.streetsblog.org,,,,western-us,US,research,active,story-tracker,2026-12-19,,,,
 siasat-daily,Siasat Daily,,Official news channels,web,siasat.com,,,,indian,IN,research,active,story-tracker,2026-12-19,,,,
 sbs-news,SBS News,,Official news channels,web,news.sbs.co.kr,,,,wire,KR,research,active,user,2026-12-20,,,,
 saudi-gazette,Saudi Gazette,,Official news channels,web,saudigazette.com.sa,,,,wire,SA,research,active,user,2026-12-20,,,,
+sudan-tribune,Sudan Tribune,,Official news channels,web,sudantribune.com,,,,sudanese,SD,research,active,story-tracker,2026-12-22,,,,
+the-defense-post,The Defense Post,,Official news channels,web,thedefensepost.com,,,,defense,US,research,active,story-tracker,2026-12-22,,,,
+the-new-voice-of-ukraine,The New Voice of Ukraine,,Official news channels,web,nv.ua,,,,ukrainian,UA,research,active,story-tracker,2026-12-22,,,,
+ukrinform,Ukrinform,,Official news channels,web,ukrinform.net,,,,ukrainian,UA,research,active,story-tracker,2026-12-22,,,,
+venezuela-weekly,Venezuela Weekly,,Official news channels,web,venezuelaweekly.substack.com,,,,venezuelan,VE,research,active,story-tracker,2026-12-22,,,,
