@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T12:18:02Z",
+  "updated_at": "2026-12-25T12:17:34Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -28,8 +28,8 @@
         "un news",
         "noon briefing"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 628,
+      "last_update_at": "2026-12-25",
+      "update_count": 629,
       "resolved_at": null,
       "notes": "Created 2026-11-03. Umbrella story for the UN's own daily reporting. Beats: scripts/un_story_updates.py from data/un_daily/reports.csv (scripts/pull_un_daily.py) — every report, with General Assembly reports also copied onto the UNGA 81 branch (parent_id). Feed rows: link_sources=['UN News'] makes link_stories.py link every UN News row and nothing else (keywords alone would pull in the whole wire); update_stories.py (7a) skips link_sources stories.",
       "custom": true,
@@ -122,8 +122,8 @@
         "mindich",
         "zelensky"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 60,
+      "last_update_at": "2026-12-25",
+      "update_count": 61,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 via web research; no coverage in intel_feed."
     },
@@ -166,8 +166,8 @@
         "starship",
         "spaceport"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 72,
+      "last_update_at": "2026-12-25",
+      "update_count": 73,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -205,8 +205,8 @@
         "zaporizhzhia",
         "kherson"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 918,
+      "last_update_at": "2026-12-25",
+      "update_count": 919,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -249,8 +249,8 @@
         "reunification",
         "taipei"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 557,
+      "last_update_at": "2026-12-25",
+      "update_count": 559,
       "resolved_at": null,
       "notes": "",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg/1920px-2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg",
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 84,
+      "last_update_at": "2026-12-25",
+      "update_count": 86,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -695,8 +695,8 @@
         "redistricting",
         "kalshi"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 123,
+      "last_update_at": "2026-12-25",
+      "update_count": 124,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -763,8 +763,8 @@
         "lok sabha",
         "rahul gandhi"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 134,
+      "last_update_at": "2026-12-25",
+      "update_count": 137,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -888,8 +888,8 @@
         "hts",
         "golan"
       ],
-      "last_update_at": "2026-12-23",
-      "update_count": 561,
+      "last_update_at": "2026-12-25",
+      "update_count": 562,
       "resolved_at": null,
       "notes": "Seeded 2026-09-04 from DW interview on SDF dissolution (youtube NdTqksVqy78). Syria-specific sources registered at the same time: enab-baladi, sana, syria-direct, north-press-agency, middle-east-eye, al-monitor, arab-news, gdelt-sy-syria, plus research-scope SOHR, The New Arab, Rudaw, World Bank, IMF, ICG.",
       "custom": true,
