@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:17:34Z",
+  "updated_at": "2026-12-26T12:17:35Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -205,8 +205,8 @@
         "zaporizhzhia",
         "kherson"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 919,
+      "last_update_at": "2026-12-26",
+      "update_count": 920,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -624,8 +624,8 @@
         "uav",
         "swarm"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 62,
+      "last_update_at": "2026-12-26",
+      "update_count": 63,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -661,8 +661,8 @@
         "blockade",
         "missile"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 1285,
+      "last_update_at": "2026-12-26",
+      "update_count": 1287,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 from intel_feed, past-4-months major beats."
     },
@@ -729,8 +729,8 @@
         "tren de aragua",
         "essequibo"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 109,
+      "last_update_at": "2026-12-26",
+      "update_count": 110,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-21 from intel_feed via scripts/backfill_story_updates.py."
     },
@@ -1004,8 +1004,8 @@
         "general strike",
         "prime minister"
       ],
-      "last_update_at": "2026-12-24",
-      "update_count": 206,
+      "last_update_at": "2026-12-26",
+      "update_count": 207,
       "resolved_at": null,
       "notes": "Seeded 2026-10-18 at Chirag's request. France-specific sources registered at the same time: le-monde-english, rfi-english, the-local-france (wire), connexion-france (research).",
       "custom": true,
