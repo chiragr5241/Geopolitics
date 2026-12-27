@@ -28,7 +28,7 @@ kyiv-post,Kyiv Post,Kiev Post,Official news channels,web,kyivpost.com,,,,ukraini
 ukrainska-pravda,Ukrainska Pravda,Ukrayinska Pravda;Ukrainian Pravda,Official news channels,web,pravda.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-17T12:19:28Z,1,
 euromaidan-press,Euromaidan Press,Euromaidan,Official news channels,web,euromaidanpress.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,,,
 hromadske,Hromadske,Hromadske International;Gromadske,Official news channels,web,hromadske.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,,,
-interfax-ukraine,Interfax-Ukraine,Interfax Ukraine;Interfax,Official news channels,web,interfax.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-25T12:17:34Z,1,
+interfax-ukraine,Interfax-Ukraine,Interfax Ukraine;Interfax,Official news channels,web,interfax.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-27T12:17:25Z,1,
 rferl,RFE/RL,Radio Free Europe;Radio Free Europe/Radio Liberty;Radio Liberty,Official news channels,web,rferl.org,,,,western-us,US,research,active,seed,2026-07-28,,,,
 moscow-times,The Moscow Times,Moscow Times,Official news channels,web,themoscowtimes.com,,,,russia,RU,research,active,seed,2026-07-28,,2026-12-15T12:16:58Z,1,
 tass,TASS,ITAR-TASS;Tass Russian News Agency,Official news channels,web,tass.com,,,,russia,RU,research,active,seed,2026-07-28,,2026-11-06T07:54:25Z,1,
@@ -39,7 +39,7 @@ nikkei,Nikkei Asia,Nikkei;Nikkei Asian Review,Official news channels,web,asia.ni
 yonhap,Yonhap,Yonhap News Agency,Official news channels,web,en.yna.co.kr,,,,korean,KR,research,active,seed,2026-07-28,,,,
 the-diplomat,The Diplomat,Diplomat Magazine,Official news channels,web,thediplomat.com,,,,asia-analysis,US,research,active,seed,2026-07-28,,,,
 times-of-india,The Times of India,Times of India;TOI,Official news channels,web,timesofindia.indiatimes.com,,,,indian,IN,research,active,seed,2026-07-28,,,,
-ani,ANI,Asian News International,Official news channels,web,aninews.in,,,,indian,IN,research,active,seed,2026-07-28,,2026-12-25T12:17:34Z,1,
+ani,ANI,Asian News International,Official news channels,web,aninews.in,,,,indian,IN,research,active,seed,2026-07-28,,2026-12-27T12:17:25Z,2,
 anadolu,Anadolu Agency,Anadolu;AA,Official news channels,web,aa.com.tr,,,,turkish,TR,research,active,seed,2026-07-28,,2026-11-02T12:31:46Z,1,
 jerusalem-post,The Jerusalem Post,Jerusalem Post;JPost,Official news channels,web,jpost.com,,,,israeli,IL,research,active,seed,2026-07-28,,2026-11-22T13:24:40Z,1,
 times-of-israel,The Times of Israel,Times of Israel;ToI Israel,Official news channels,web,timesofisrael.com,,,,israeli,IL,research,active,seed,2026-07-28,,2026-12-26T12:17:35Z,1,
@@ -256,11 +256,11 @@ the-new-yorker,The New Yorker,The new yorker,Official news channels,web,newyorke
 nyc-mayor-s-office,NYC Mayor's Office,NYC Mayors Youtube: https://www.youtube.com/@NYCMayorsOffice,Official news channels,youtube,youtube.com,,https://www.youtube.com/feeds/videos.xml?channel_id=UClnI1zhyzv_BPb-VSHEtniw,,video,US,video,active,user,2026-07-28,NYC Mayors Youtube: https://www.youtube.com/@NYCMayorsOffice,2026-12-25T12:17:34Z,1,
 air-space-forces-magazine,Air & Space Forces Magazine,Air Force Magazine;AFA Magazine;airandspaceforces.com,Official news channels,web,airandspaceforces.com,,,,western-us,US,research,active,agent,2026-07-28,,2026-07-28T20:56:44Z,1,Air & Space Forces Association magazine (formerly Air Force Magazine)
 arms-control-association,Arms Control Association,,Official news channels,web,armscontrol.org,,,,,US,research,active,agent,2026-07-29,,,,
-taipei-times,Taipei Times,,Official news channels,web,taipeitimes.com,,,,taiwan,TW,research,active,user,2026-07-31,,2026-12-08T12:17:39Z,1,
+taipei-times,Taipei Times,,Official news channels,web,taipeitimes.com,,,,taiwan,TW,research,active,user,2026-07-31,,2026-12-27T12:17:25Z,1,
 nbc-new-york,NBC New York,,Official news channels,web,nbcnewyork.com,,,,western-us,US,research,active,user,2026-08-24,,2026-11-16T13:30:47Z,1,
 business-standard,Business Standard,,Official news channels,web,business-standard.com,,,,india,IN,research,active,user,2026-08-24,,,,
 business-recorder,Business Recorder,,Official news channels,web,brecorder.com,,,,,PK,research,active,user,2026-08-25,,,,
-enab-baladi,Enab Baladi,Enab Baladi English;عنب بلدي,Official news channels,rss,enabbaladi.net,,https://english.enabbaladi.net/feed/,,syrian-independent,SY,wire,active,agent,2026-09-04,,2026-12-03T15:03:32Z,12,"Syrian independent outlet founded in Daraya 2011; strongest daily coverage of post-Assad governance, reconstruction and local politics. RSS works; article pages return 403 to our crawler, so og:image scraping fails for its beats."
+enab-baladi,Enab Baladi,Enab Baladi English;عنب بلدي,Official news channels,rss,enabbaladi.net,,https://english.enabbaladi.net/feed/,,syrian-independent,SY,wire,active,agent,2026-09-04,,2026-12-27T12:17:25Z,1,"Syrian independent outlet founded in Daraya 2011; strongest daily coverage of post-Assad governance, reconstruction and local politics. RSS works; article pages return 403 to our crawler, so og:image scraping fails for its beats."
 sana,SANA,Syrian Arab News Agency;SANA English,Official news channels,rss,sana.sy,,https://sana.sy/en/?feed=rss2,,syrian-state,SY,wire,active,agent,2026-09-04,,2026-12-23T12:17:23Z,1,"Syrian state news agency — the Damascus government's own line on decrees, ministries, diplomacy and reconstruction deals. Read as official framing, not neutral reporting."
 syria-direct,Syria Direct,SyriaDirect,Official news channels,rss,syriadirect.org,,https://syriadirect.org/feed/,,syrian-independent,SY,wire,active,agent,2026-09-04,,2026-12-03T15:03:32Z,2,"In-depth Syrian reporting/analysis: displacement and returns, services, economy, transitional justice."
 north-press-agency,North Press Agency,NPA;NPA Syria;North Press,Official news channels,rss,npasyria.com,,https://npasyria.com/en/feed/,,syrian-kurdish,SY,wire,active,agent,2026-09-04,,2026-12-03T15:03:32Z,10,"Northeast Syria / Kurdish-region outlet — the view from Hasakah, Raqqa, Deir ez-Zor on SDF integration and AANES dissolution."
@@ -284,7 +284,7 @@ mit-technology-review,MIT Technology Review,MIT Tech Review;Technology Review,Of
 uk-ai-security-institute,UK AI Security Institute,AISI;AI Safety Institute,Official news channels,web,aisi.gov.uk,,,,institutional,GB,research,active,agent,2026-10-18,,,,
 metr,METR,Model Evaluation and Threat Research,Official news channels,web,metr.org,,,,institutional,US,research,active,agent,2026-10-18,,,,
 un-press,UN Meetings Coverage,UN Press;press.un.org;UN Meetings Coverage and Press Releases,Official news channels,web,press.un.org,,https://press.un.org/en/rss.xml,,institutional,UN,research,active,user,2026-11-04,,2026-12-19T12:17:58Z,1,Official record of UN meetings. Pulled by scripts/pull_un_daily.py (NOT pull_wires); its RSS holds only the 10 latest releases; HTML pages 406 automated clients.
-latin-times,Latin Times,,Official news channels,web,latintimes.com,,,,research,US,research,active,user,2026-11-12,,,,
+latin-times,Latin Times,,Official news channels,web,latintimes.com,,,,research,US,research,active,user,2026-11-12,,2026-12-27T12:17:25Z,1,
 townhall,Townhall,,Official news channels,web,townhall.com,,,,research,US,research,active,user,2026-11-12,,,,
 washington-times,Washington Times,,Official news channels,web,washingtontimes.com,,,,research,US,research,active,user,2026-11-12,,2026-11-17T12:19:28Z,1,
 the-peninsula,The Peninsula,,Official news channels,web,thepeninsulaqatar.com,,,,gulf,QA,research,active,story-tracker,2026-11-12,,,,
@@ -292,7 +292,7 @@ sud-ua,sud.ua,Sud.ua;Judicial-Legal Newspaper,Official news channels,web,sud.ua,
 slovo-i-dilo,Slovo i Dilo,,Official news channels,web,slovoidilo.ua,,,,Ukrainian political news and analysis,UA,research,active,user,2026-11-13,,,,
 lys-e,Élysée,Elysee;Elysée;French Presidency,Official news channels,web,elysee.fr,,,,official,FR,research,active,user,2026-11-13,,,,
 focus-taiwan,Focus Taiwan,,Official news channels,web,focustaiwan.tw,,,,regional,TW,research,active,user,2026-11-17,,2026-12-25T12:17:34Z,1,
-deccan-herald,Deccan Herald,,Official news channels,web,deccanherald.com,,,,Indian national daily,IN,research,active,user,2026-11-21,,,,
+deccan-herald,Deccan Herald,,Official news channels,web,deccanherald.com,,,,Indian national daily,IN,research,active,user,2026-11-21,,2026-12-27T12:17:25Z,1,
 the-decoder,The Decoder,,Official news channels,web,the-decoder.com,,,,research,DE,research,active,user,2026-11-30,,,,
 d-ua,D.UA,,Official news channels,web,news.d.ua,,,,ukrainian,UA,research,active,story-tracker,2026-11-30,,,,
 la-regi-n,La Región,,Official news channels,web,laregion.es,,,,Spanish regional daily,ES,research,active,story-tracker,2026-11-30,,,,
@@ -321,3 +321,5 @@ the-new-voice-of-ukraine,The New Voice of Ukraine,,Official news channels,web,nv
 ukrinform,Ukrinform,,Official news channels,web,ukrinform.net,,,,ukrainian,UA,research,active,story-tracker,2026-12-22,,,,
 venezuela-weekly,Venezuela Weekly,,Official news channels,web,venezuelaweekly.substack.com,,,,venezuelan,VE,research,active,story-tracker,2026-12-22,,,,
 el-nacional,El Nacional,,Official news channels,web,elnacional.com,,,,independent,VE,research,active,user,2026-12-26,,,,Venezuelan daily; article seen on elnacional.com 2026-12-26
+lb-ua,LB.ua,,Official news channels,web,lb.ua,,,,,UA,research,active,user,2026-12-27,,,,
+keeptrack,KeepTrack,,Official news channels,web,keeptrack.space,,,,,US,research,active,user,2026-12-27,,,,

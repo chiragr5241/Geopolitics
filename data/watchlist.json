@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:17:35Z",
+  "updated_at": "2026-12-27T12:17:25Z",
   "stories": [
     {
       "story_id": "st-20261103-united-nations",
@@ -122,8 +122,8 @@
         "mindich",
         "zelensky"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 61,
+      "last_update_at": "2026-12-27",
+      "update_count": 63,
       "resolved_at": null,
       "notes": "Backfilled 2026-07-17 via web research; no coverage in intel_feed."
     },
@@ -166,8 +166,8 @@
         "starship",
         "spaceport"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 73,
+      "last_update_at": "2026-12-27",
+      "update_count": 74,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -249,8 +249,8 @@
         "reunification",
         "taipei"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 559,
+      "last_update_at": "2026-12-27",
+      "update_count": 560,
       "resolved_at": null,
       "notes": "",
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg/1920px-2020-04-23_Seaman_Xi_Chan_stands_lookout_on_the_flight_deck_as_USS_Barry_%28DDG_52%29_transits_the_Taiwan_Strait.jpg",
@@ -293,8 +293,8 @@
         "nypd",
         "city hall"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 86,
+      "last_update_at": "2026-12-27",
+      "update_count": 87,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -763,8 +763,8 @@
         "lok sabha",
         "rahul gandhi"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 137,
+      "last_update_at": "2026-12-27",
+      "update_count": 140,
       "resolved_at": null,
       "notes": "",
       "custom": true,
@@ -888,8 +888,8 @@
         "hts",
         "golan"
       ],
-      "last_update_at": "2026-12-25",
-      "update_count": 562,
+      "last_update_at": "2026-12-27",
+      "update_count": 563,
       "resolved_at": null,
       "notes": "Seeded 2026-09-04 from DW interview on SDF dissolution (youtube NdTqksVqy78). Syria-specific sources registered at the same time: enab-baladi, sana, syria-direct, north-press-agency, middle-east-eye, al-monitor, arab-news, gdelt-sy-syria, plus research-scope SOHR, The New Arab, Rudaw, World Bank, IMF, ICG.",
       "custom": true,
