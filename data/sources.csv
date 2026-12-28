@@ -9,7 +9,7 @@ gdelt-cn-taiwan,GDELT/CN Taiwan,GDELT CN;GDELT China,Official news channels,gdel
 gdelt-ir-mideast,GDELT/IR MidEast,GDELT IR;GDELT Iran,Official news channels,gdelt,gdeltproject.org,,,israel sourcecountry:IR sourcelang:english,iranian,IR,wire,active,seed,2026-07-28,,2026-12-02T12:46:09Z,0,Iranian-reported Israel coverage
 spectator-index,Spectator Index,spectator;The Spectator Index;@spectatorindex,Official news channels,social,twitter.com,,,,aggregator,,wire,active,seed,2026-07-28,,,,Curated tweet stream (pull_spectator.py)
 reuters,Reuters,Reuter;Thomson Reuters;Reuters News,Official news channels,web,reuters.com,,,,western-wire,GB,research,active,seed,2026-07-28,,2026-12-19T12:17:53Z,1,
-associated-press,Associated Press,AP;AP News;The Associated Press;apnews,Official news channels,rss,apnews.com,,https://news.google.com/rss/search?q=site:apnews.com+when:2d&hl=en-US&gl=US&ceid=US:en,,western-wire,US,wire,active,seed,2026-07-28,,2026-12-20T12:16:56Z,1,"Pulled via a Google News RSS query scoped to site:apnews.com. AP publishes no public RSS, GDELT indexes no apnews.com articles, and apnews.com blocks automated fetches - this proxy is the only route that returns AP items. Consequence: the item URL is a news.google.com redirect that does not resolve server-side, so AP rows carry no scraped lead image; the link still opens the right AP article in a browser."
+associated-press,Associated Press,AP;AP News;The Associated Press;apnews,Official news channels,rss,apnews.com,,https://news.google.com/rss/search?q=site:apnews.com+when:2d&hl=en-US&gl=US&ceid=US:en,,western-wire,US,wire,active,seed,2026-07-28,,2026-12-28T12:17:30Z,1,"Pulled via a Google News RSS query scoped to site:apnews.com. AP publishes no public RSS, GDELT indexes no apnews.com articles, and apnews.com blocks automated fetches - this proxy is the only route that returns AP items. Consequence: the item URL is a news.google.com redirect that does not resolve server-side, so AP rows carry no scraped lead image; the link still opens the right AP article in a browser."
 agence-france-presse,Agence France-Presse,AFP;France Presse,Official news channels,web,afp.com,,,,french,FR,research,active,seed,2026-07-28,,,,
 the-guardian,The Guardian,Guardian;Guardian UK,Official news channels,web,theguardian.com,,,,western-uk,GB,research,active,seed,2026-07-28,,,,
 new-york-times,The New York Times,NYT;New York Times;NY Times,Official news channels,web,nytimes.com,,,,western-us,US,research,active,seed,2026-07-28,,,,
@@ -23,7 +23,7 @@ npr,NPR,National Public Radio,Official news channels,web,npr.org,,,,western-us,U
 politico,Politico,Politico EU;Politico Europe,Official news channels,web,politico.com,,,,western-us,US,research,active,seed,2026-07-28,,,,
 the-hill,The Hill,Hill,Official news channels,web,thehill.com,,,,western-us,US,research,active,seed,2026-07-28,,2026-11-27T13:31:21Z,1,
 france-24,France 24,France24;F24,Official news channels,web,france24.com,,,,french,FR,research,active,seed,2026-07-28,,2026-12-24T12:18:02Z,1,
-kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-22T12:17:29Z,1,
+kyiv-independent,Kyiv Independent,The Kyiv Independent;Kiev Independent,Official news channels,web,kyivindependent.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-28T12:17:30Z,1,
 kyiv-post,Kyiv Post,Kiev Post,Official news channels,web,kyivpost.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-12-23T12:17:23Z,1,
 ukrainska-pravda,Ukrainska Pravda,Ukrayinska Pravda;Ukrainian Pravda,Official news channels,web,pravda.com.ua,,,,ukrainian,UA,research,active,seed,2026-07-28,,2026-11-17T12:19:28Z,1,
 euromaidan-press,Euromaidan Press,Euromaidan,Official news channels,web,euromaidanpress.com,,,,ukrainian,UA,research,active,seed,2026-07-28,,,,
@@ -40,7 +40,7 @@ yonhap,Yonhap,Yonhap News Agency,Official news channels,web,en.yna.co.kr,,,,kore
 the-diplomat,The Diplomat,Diplomat Magazine,Official news channels,web,thediplomat.com,,,,asia-analysis,US,research,active,seed,2026-07-28,,,,
 times-of-india,The Times of India,Times of India;TOI,Official news channels,web,timesofindia.indiatimes.com,,,,indian,IN,research,active,seed,2026-07-28,,,,
 ani,ANI,Asian News International,Official news channels,web,aninews.in,,,,indian,IN,research,active,seed,2026-07-28,,2026-12-27T12:17:25Z,2,
-anadolu,Anadolu Agency,Anadolu;AA,Official news channels,web,aa.com.tr,,,,turkish,TR,research,active,seed,2026-07-28,,2026-11-02T12:31:46Z,1,
+anadolu,Anadolu Agency,Anadolu;AA,Official news channels,web,aa.com.tr,,,,turkish,TR,research,active,seed,2026-07-28,,2026-12-28T12:17:30Z,1,
 jerusalem-post,The Jerusalem Post,Jerusalem Post;JPost,Official news channels,web,jpost.com,,,,israeli,IL,research,active,seed,2026-07-28,,2026-11-22T13:24:40Z,1,
 times-of-israel,The Times of Israel,Times of Israel;ToI Israel,Official news channels,web,timesofisrael.com,,,,israeli,IL,research,active,seed,2026-07-28,,2026-12-26T12:17:35Z,1,
 haaretz,Haaretz,Ha'aretz,Official news channels,web,haaretz.com,,,,israeli,IL,research,active,seed,2026-07-28,,,,
@@ -266,11 +266,11 @@ syria-direct,Syria Direct,SyriaDirect,Official news channels,rss,syriadirect.org
 north-press-agency,North Press Agency,NPA;NPA Syria;North Press,Official news channels,rss,npasyria.com,,https://npasyria.com/en/feed/,,syrian-kurdish,SY,wire,active,agent,2026-09-04,,2026-12-03T15:03:32Z,10,"Northeast Syria / Kurdish-region outlet — the view from Hasakah, Raqqa, Deir ez-Zor on SDF integration and AANES dissolution."
 middle-east-eye,Middle East Eye,MEE,Official news channels,rss,middleeasteye.net,,https://www.middleeasteye.net/rss,,mideast,GB,wire,active,agent,2026-09-04,,2026-11-29T12:47:24Z,20,"London-based Middle East outlet, heavy Syria/Turkey/Gulf coverage."
 al-monitor,Al-Monitor,Al Monitor;AlMonitor,Official news channels,rss,al-monitor.com,,https://www.al-monitor.com/rss,,mideast,US,wire,active,agent,2026-09-04,,2026-12-03T15:03:32Z,20,Regional politics and diplomacy analysis; strong on Damascus-Ankara-Gulf-Washington triangulation.
-arab-news,Arab News,ArabNews,Official news channels,rss,arabnews.com,,https://www.arabnews.com/rss.xml,,gulf,SA,wire,active,agent,2026-09-04,,2026-11-09T14:36:57Z,1,"Saudi English-language daily — Gulf framing of Syria investment, aid and normalisation."
+arab-news,Arab News,ArabNews,Official news channels,rss,arabnews.com,,https://www.arabnews.com/rss.xml,,gulf,SA,wire,active,agent,2026-09-04,,2026-12-28T12:17:30Z,1,"Saudi English-language daily — Gulf framing of Syria investment, aid and normalisation."
 gdelt-sy-syria,GDELT/SY Syria,,Official news channels,gdelt,gdeltproject.org,,,syria sourcecountry:SY sourcelang:english,syrian,SY,wire,active,agent,2026-09-04,,2026-12-02T12:46:09Z,7,GDELT sweep of Syrian-domestic English-language outlets.
 syrian-observatory-for-human-rights,Syrian Observatory for Human Rights,SOHR;Syrian Observatory,Official news channels,web,syriahr.com,,,,syrian-monitor,GB,research,active,agent,2026-09-04,,,,Casualty/incident monitor. RSS returns 403 to our crawler — WebSearch only.
 the-new-arab,The New Arab,New Arab;Al-Araby Al-Jadeed;alaraby,Official news channels,web,newarab.com,,,,arab,GB,research,active,agent,2026-09-04,,2026-12-26T12:17:35Z,1,Feed blocks our crawler (403) — WebSearch only.
-rudaw,Rudaw,Rudaw English;Rudaw Media Network,Official news channels,web,rudaw.net,,,,kurdish,IQ,research,active,agent,2026-09-04,,,,Erbil-based Kurdish network — Kurdish-region politics across Syria/Iraq/Turkey. No usable RSS; WebSearch only.
+rudaw,Rudaw,Rudaw English;Rudaw Media Network,Official news channels,web,rudaw.net,,,,kurdish,IQ,research,active,agent,2026-09-04,,2026-12-28T12:17:30Z,1,Erbil-based Kurdish network — Kurdish-region politics across Syria/Iraq/Turkey. No usable RSS; WebSearch only.
 world-bank,World Bank,The World Bank;World Bank Group,Official news channels,web,worldbank.org,,,,institutional,UN,research,active,agent,2026-09-04,,,,"Syria macro/reconstruction assessments, damage-and-needs estimates, GDP projections."
 international-monetary-fund,International Monetary Fund,IMF,Official news channels,web,imf.org,,,,institutional,UN,research,active,agent,2026-09-04,,,,"Article IV / staff reports on Syria's currency, banking sector and fiscal reconstruction."
 international-crisis-group,International Crisis Group,ICG;Crisis Group,Official news channels,web,crisisgroup.org,,,,institutional,BE,research,active,agent,2026-09-04,,,,"Syria transition reports — security-sector integration, sectarian violence, sanctions policy."
@@ -296,7 +296,7 @@ deccan-herald,Deccan Herald,,Official news channels,web,deccanherald.com,,,,Indi
 the-decoder,The Decoder,,Official news channels,web,the-decoder.com,,,,research,DE,research,active,user,2026-11-30,,,,
 d-ua,D.UA,,Official news channels,web,news.d.ua,,,,ukrainian,UA,research,active,story-tracker,2026-11-30,,,,
 la-regi-n,La Región,,Official news channels,web,laregion.es,,,,Spanish regional daily,ES,research,active,story-tracker,2026-11-30,,,,
-political-wire,Political Wire,,Official news channels,web,politicalwire.com,,,,western-us,US,research,active,story-tracker,2026-11-30,,2026-12-21T12:17:00Z,1,
+political-wire,Political Wire,,Official news channels,web,politicalwire.com,,,,western-us,US,research,active,story-tracker,2026-11-30,,2026-12-28T12:17:30Z,1,
 axios,Axios,,Official news channels,web,axios.com,,,,us,US,research,active,user,2026-12-05,,,,
 mpr-news,MPR News,,Official news channels,web,mprnews.org,,,,us,US,research,active,user,2026-12-05,,,,
 yahoo-news,Yahoo News,,Official news channels,web,yahoo.com,,,,us,US,research,active,user,2026-12-05,,,,
@@ -306,7 +306,7 @@ unn,UNN,Ukrainian National News,Official news channels,web,unn.ua,,,,research,UA
 amny,amNY,,Official news channels,web,amny.com,,,,local,US,research,active,user,2026-12-08,,2026-12-25T12:17:34Z,1,
 lcp,LCP,,Official news channels,web,lcp.fr,,,,research,FR,research,active,user,2026-12-13,,2026-12-26T12:17:35Z,1,
 the-shillong-times,The Shillong Times,,Official news channels,web,theshillongtimes.com,,,,research,IN,research,active,user,2026-12-13,,,,
-iran-international,Iran International,,Official news channels,web,iranintl.com,,,,iran-diaspora,GB,research,active,user,2026-12-17,,2026-12-20T12:16:56Z,1,
+iran-international,Iran International,,Official news channels,web,iranintl.com,,,,iran-diaspora,GB,research,active,user,2026-12-17,,2026-12-28T12:17:30Z,1,
 kuwait-times,Kuwait Times,,Official news channels,web,kuwaittimes.com,,,,gulf,KW,research,active,user,2026-12-17,,2026-12-17T12:17:33Z,1,
 ouest-france,Ouest-France,,Official news channels,web,ouest-france.fr,,,,french,FR,research,active,story-tracker,2026-12-19,,2026-12-22T12:17:29Z,1,
 franceinfo,franceinfo,,Official news channels,web,franceinfo.fr,,,,french,FR,research,active,story-tracker,2026-12-19,,,,
@@ -323,3 +323,5 @@ venezuela-weekly,Venezuela Weekly,,Official news channels,web,venezuelaweekly.su
 el-nacional,El Nacional,,Official news channels,web,elnacional.com,,,,independent,VE,research,active,user,2026-12-26,,,,Venezuelan daily; article seen on elnacional.com 2026-12-26
 lb-ua,LB.ua,,Official news channels,web,lb.ua,,,,,UA,research,active,user,2026-12-27,,,,
 keeptrack,KeepTrack,,Official news channels,web,keeptrack.space,,,,,US,research,active,user,2026-12-27,,,,
+pbs-newshour,PBS NewsHour,,Official news channels,web,pbs.org,,,,,US,research,active,user,2026-12-28,,,,
+unite-ai,Unite.AI,,Official news channels,web,unite.ai,,,,,US,research,active,user,2026-12-28,,,,
